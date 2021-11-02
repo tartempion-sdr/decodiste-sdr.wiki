@@ -16,9 +16,8 @@ ls
 
 python decodiste-sdr-beta-1.py 
 
-#############
-mise a jour:
-#############
+
+### mise a jour: ###
 
 
 git pull
