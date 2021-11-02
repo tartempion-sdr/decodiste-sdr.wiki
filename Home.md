@@ -4,20 +4,20 @@ Welcome to the decodiste-sdr wiki!
 
 ouvrez votre terminal.  # ctrl+alt+t
 
-git clone https://github.com/tartempion-sdr/decodiste-sdr.git
+user@name:~$ git clone https://github.com/tartempion-sdr/decodiste-sdr.git
 
-git branch
+user@name:~$ git branch
 
-git switch master
+user@name:~$ git switch master
 
-cd decodiste-sdr
+user@name:~$ cd decodiste-sdr
 
-ls
+user@name:~$ ls
 
-python decodiste-sdr-beta-1.py 
+user@name:~$ python3 decodiste-sdr-beta-1.py 
 
 
 ### mise a jour: ###
 
 
-git pull
+user@name:~$ git pull
