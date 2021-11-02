@@ -19,5 +19,10 @@ user@name:~$ python3 decodiste-sdr-beta-1.py
 
 ### mise a jour: ###
 
+user@name:~$ cd decodiste-sdr
 
 user@name:~$ git pull
+
+puis:
+
+user@name:~$ python3 decodiste-sdr-beta-1.py 
