@@ -1,6 +1,6 @@
 Welcome to the decodiste-sdr wiki!
- 
-ici sera decrit comment installer le programme sur votre systéme d'exploitation linux.
+
+installation du programme sur votre systéme d'exploitation linux:
 
 ouvrez votre terminal.  # ctrl+alt+t
 
@@ -15,3 +15,10 @@ cd decodiste-sdr
 ls
 
 python decodiste-sdr-beta-1.py 
+
+#############
+mise a jour:
+#############
+
+
+git pull
