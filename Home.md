@@ -1,6 +1,6 @@
 Welcome to the decodiste-sdr wiki!
 
-installation du programme sur votre systéme d'exploitation linux:
+### installation du programme sur votre systéme d'exploitation linux: ###
 
 ouvrez votre terminal.  # ctrl+alt+t
 
